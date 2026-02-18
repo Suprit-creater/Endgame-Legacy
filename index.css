@@ -1,0 +1,29 @@
+body{
+    background-color:black ;
+}
+header {
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 20px 0;
+    position:fixed;
+    width: 100%;
+    top: 0%;
+    z-index: 1000;
+
+}
+
+nav {
+    display: flex;                     
+    justify-content: center;             
+    gap: 40px;                           
+}
+
+nav a {
+    color: white;                    
+    text-decoration: none;               
+    font-weight: bold;                     
+    transition: 0.3s;                   
+}
+
+nav a:hover {
+    color: #e62429;                       
+}
